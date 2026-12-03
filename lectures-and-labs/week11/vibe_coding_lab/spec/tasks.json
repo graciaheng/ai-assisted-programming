@@ -1,0 +1,20 @@
+{
+  "next_id": 3,
+  "free_ids": [],
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Revise Java",
+      "priority": "high",
+      "due": "2026-12-01",
+      "done": false
+    },
+    {
+      "id": 2,
+      "title": "Lab report",
+      "priority": "low",
+      "due": null,
+      "done": false
+    }
+  ]
+}
