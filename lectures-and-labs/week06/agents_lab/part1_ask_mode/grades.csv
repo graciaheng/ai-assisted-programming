@@ -1,5 +1,5 @@
 name,grade,subject
-Alice Smith,85,Mathematics
+Alice Smith, -85, Mathematics
 Bob Johnson,95, Physics
 Charlie Brown,45,Chemistry
 Diana Prince,86, Biology

@@ -28,7 +28,7 @@ def load_grades(filename: str) -> List[Dict[str, any]]:
         for row in reader:
             student = {
                 'name': row['name'],
-                'grade': float(row['grade']),  # FIXED Bug: What if the value isn't a valid integer?
+                'grade': int(row['grade']),  # FIXED Bug: What if the value isn't a valid integer?
                 'subject': row['subject']
             }
             students.append(student)
@@ -42,7 +42,6 @@ def calculate_average(grades: List[int]) -> float:
         return None
     return sum(grades) / len(grades)  # FIXED Bug: What if grades is empty?
     
-
 
 def find_highest_grade(students: List[Dict[str, any]]) -> Dict[str, any]:
     """Find the student with the highest grade."""
